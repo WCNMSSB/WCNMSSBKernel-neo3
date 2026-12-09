@@ -16,7 +16,7 @@ SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note
 
 All original copyright notices are preserved.
 
-Modifications are made by WCNMSSB.
+Modifications are made by [WCNMSSB](https://github.com/WCNMSSB).
 
 This project is not affiliated with, endorsed by,
 or supported by ByteDance or PICO.
